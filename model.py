@@ -6,7 +6,7 @@ class Todo(BaseModel):
     item: str
 
 
-class course_record(BaseModel):
+class CourseRecord(BaseModel):
     course_name: str
     year: str
     semester: str
