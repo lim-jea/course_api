@@ -1,9 +1,110 @@
-
 [
     {
-    "course_name": "오픈소스소프트웨어실습",
-    "year": "2026",
-    "semester": "1",
-    "grade": "A+"
+        "course_name": "오픈소스소프트웨어실습",
+        "year": "2026",
+        "semester": "1",
+        "grade": ""
+    },
+    {
+        "course_name": "자연어처리기초및응용",
+        "year": "2026",
+        "semester": "1",
+        "grade": ""
+    },
+    {
+        "course_name": "산학협력캡스톤설계1",
+        "year": "2026",
+        "semester": "1",
+        "grade": ""
+    },
+    {
+        "course_name": "기계학습",
+        "year": "2025",
+        "semester": "1",
+        "grade": "A+"
+    },
+    {
+        "course_name": "데이터마이닝",
+        "year": "2025",
+        "semester": "2",
+        "grade": "A+"
+    },
+    {
+        "course_name": "빅데이터알고리즘",
+        "year": "2025",
+        "semester": "2",
+        "grade": "A0"
+    },
+    {
+        "course_name": "데이터베이스",
+        "year": "2023",
+        "semester": "2",
+        "grade": "B0"
+    },
+    {
+        "course_name": "자료구조",
+        "year": "2023",
+        "semester": "2",
+        "grade": "B0"
+    },
+    {
+        "course_name": "객체지향프로그래밍",
+        "year": "2023",
+        "semester": "1",
+        "grade": "B+"
+    },
+    {
+        "course_name": "빅데이터프로그래밍",
+        "year": "2023",
+        "semester": "1",
+        "grade": "B+"
+    },
+    {
+        "course_name": "고급C프로그래밍",
+        "year": "2022",
+        "semester": "2",
+        "grade": "A+"
+    },
+    {
+        "course_name": "프로그래밍기초",
+        "year": "2022",
+        "semester": "1",
+        "grade": "A+"
+    },
+    {
+        "course_name": "인터넷활용",
+        "year": "2025",
+        "semester": "2",
+        "grade": "A+"
+    },
+    {
+        "course_name": "경영통계",
+        "year": "2025",
+        "semester": "2",
+        "grade": "A+"
+    },
+    {
+        "course_name": "블록체인의이해",
+        "year": "2025",
+        "semester": "1",
+        "grade": "A+"
+    },
+    {
+        "course_name": "영어회화1",
+        "year": "2023",
+        "semester": "2",
+        "grade": "A0"
+    },
+    {
+        "course_name": "대학영어",
+        "year": "2022",
+        "semester": "2",
+        "grade": "B0"
+    },
+    {
+        "course_name": "과학철학의이해",
+        "year": "2022",
+        "semester": "1",
+        "grade": "B0"
     }
 ]
